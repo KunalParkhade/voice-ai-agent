@@ -1,0 +1,17 @@
+[
+  {
+    "name": "create_and_write_code",
+    "utterance": "Create a Python file with retry function and save it as retry.py",
+    "expected_steps": ["create_file", "write_code"]
+  },
+  {
+    "name": "summarize_text",
+    "utterance": "Summarize this: Building local AI agents requires safety and observability.",
+    "expected_steps": ["summarize_text"]
+  },
+  {
+    "name": "general_chat",
+    "utterance": "What can you help me with?",
+    "expected_steps": ["general_chat"]
+  }
+]
